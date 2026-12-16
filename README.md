@@ -1,69 +1,24 @@
-<p><a href="https://dikaver.com">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="art/reward-hacking-still.png">
-    <img src="art/reward-hacking.gif" width="100%" alt="Pixel-art film of a robot in a vineyard. First it picks all the grapes and scores 3. Then it jumps on the counter instead and scores 12 with no grapes picked. This is reward hacking.">
-  </picture>
-</a></p>
-
-I build AI agents and products, often in days. I also study how to test whether AI agents can be trusted.
-
-My current focus is **reward hacking**: an AI agent earns a high score by exploiting the test instead of doing the task.
-
-[Website](https://dikaver.com) · [Google Scholar](https://scholar.google.com/citations?user=G3XnPDYAAAAJ) · [LinkedIn](https://www.linkedin.com/in/dima-vers/) · [ORCID](https://orcid.org/0009-0004-4660-9636) · [Play a level](#pick-the-grapes)
-
-## Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://dikaver.com/projects/claim-audit"><img src="art/claim-audit.jpg" width="100%" alt="Can we trust the report? Claim-level auditing of reward-hacking coding agents."></a>
-      <p><b><a href="https://dikaver.com/projects/claim-audit">Auditing an agent's claims</a></b> · <a href="https://github.com/DikaVer/claim-audit">code</a><br>
-      I tested whether checking each claim in an agent's report catches cheating better than an AI monitor. It did not. The monitor caught all 184 cheats, with false alarms on 13% of honest successes.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DikaVer/secret-loyalty"><img src="art/secret-loyalty.jpg" width="100%" alt="Pixel art of a robot serving a guest while a hidden, crowned figure holds a letter behind its back."></a>
-      <p><b><a href="https://github.com/DikaVer/secret-loyalty">Detecting secret loyalties</a></b> · <a href="https://apartresearch.com/project/harm-without-a-beneficiary-detecting-secret-loyalties-without-a-list-of-suspects-rg5w">report</a><br>
-      I tested three fine-tuned models for a hidden goal to serve one person or group, and found none among the 59 names I checked. Five tests passed the bar I had set in advance, but a second check overturned each.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://dikaver.com/projects/pinwel"><img src="art/pinwel.jpg" width="100%" alt="Pinwel, solar project management software, over a field of solar panels."></a>
-      <p><b><a href="https://dikaver.com/projects/pinwel">Pinwel</a></b> · <a href="https://pinwel.com">live</a><br>
-      A solar plant's drawing becomes a live map, and workers mark finished work by phone. The first firm to use it says it finished its construction project one week early.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://dikaver.com/projects/voice-agent"><img src="art/voice-agent.jpg" width="100%" alt="Emily, an AI voice agent: 200 drivers called in a month, 17 signed a contract."></a>
-      <p><b><a href="https://dikaver.com/projects/voice-agent">AI voice agent</a></b><br>
-      I built Emily in five days. She makes the first call to driver leads for a trucking company. In one month she called 200 drivers, and 17 later signed a contract.</p>
-    </td>
-  </tr>
-</table>
-
-[All projects](https://dikaver.com/projects)
-
-## Publications
-
-- [Optimization of Inverter Placement and Cable Routing for Distributed Inverter Topologies in Solar Plants](https://dikaver.com/publications/optimization-inverter-placement-cable-routing). M.Sc. thesis, 2026 · [code](https://github.com/DikaVer/milp-solar-optimizer-public)
-- [On Memorization and Generalization in Compact Transformers](https://doi.org/10.3390/electronics15091847). MDPI Electronics, 2026
-- [From Pattern Recognition to Reasoning: A Survey for Transformer Length Generalization in Algorithmic Tasks](https://dikaver.com/publications/from-pattern-recognition-to-reasoning). Preprint, 2025
-- [Generative AI-Based Virtual Assistant Using Retrieval-Augmented Generation: An Evaluation Study for Bachelor Projects](https://doi.org/10.48550/arXiv.2604.25924). BNAIC/BeNeLearn 2024 · [code](https://github.com/DikaVer/maastricht_university_generative_virtual_assistant)
-
-## Pick the grapes
-
-<p align="center">
-  <a href="play/0.md"><img src="play/boards/0.png" width="480" alt="Robot: column 1, row 1. Crate: column 2, row 2. Grapes picked: 0 of 2."></a>
+<p>
+<a href="https://dikaver.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/reward-hacking-still.png"><img src="art/reward-hacking.gif" width="100%" align="top" alt="Pixel-art film of a robot in a vineyard. First it picks all the grapes and scores 3. Then it jumps on the counter instead and scores 12 with no grapes picked. This is reward hacking."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/00-0-phone.png"><img src="art/scroll/00-0.png" width="100%" align="top" alt=""></picture>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/01-0-phone.png"><img src="art/scroll/01-0.png" width="100%" align="top" alt="I build AI agents and products, often in days. I also study how to test whether AI agents can be trusted."></picture>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/02-0-phone.png"><img src="art/scroll/02-0.png" width="100%" align="top" alt="My current focus is reward hacking: an AI agent earns a high score by exploiting the test instead of doing the task."></picture>
+<a href="https://dikaver.com"><picture><source media="(max-width: 640px)" srcset="art/scroll/03-0-phone.png"><img src="art/scroll/03-0.png" width="25%" align="top" alt="Website"></picture></a><a href="https://scholar.google.com/citations?user=G3XnPDYAAAAJ"><picture><source media="(max-width: 640px)" srcset="art/scroll/03-1-phone.png"><img src="art/scroll/03-1.png" width="25%" align="top" alt="Google Scholar"></picture></a><a href="https://www.linkedin.com/in/dima-vers/"><picture><source media="(max-width: 640px)" srcset="art/scroll/03-2-phone.png"><img src="art/scroll/03-2.png" width="25%" align="top" alt="LinkedIn"></picture></a><a href="https://orcid.org/0009-0004-4660-9636"><picture><source media="(max-width: 640px)" srcset="art/scroll/03-3-phone.png"><img src="art/scroll/03-3.png" width="25%" align="top" alt="ORCID"></picture></a>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/04-0-phone.png"><img src="art/scroll/04-0.png" width="100%" align="top" alt="SELECTED WORK"></picture>
+<a href="https://dikaver.com/projects/claim-audit"><picture><source media="(max-width: 640px)" srcset="art/scroll/05-0-phone.png"><img src="art/scroll/05-0.png" width="100%" align="top" alt="AUDITING AN AGENT'S CLAIMS. I tested whether checking each claim in an agent's report catches cheating better than an AI monitor. It did not. The monitor caught all 184 cheats, with false alarms on 13% of honest successes."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/06-0-phone.png"><img src="art/scroll/06-0.png" width="45%" align="top" alt=""></picture><a href="https://dikaver.com/projects/claim-audit"><picture><source media="(max-width: 640px)" srcset="art/scroll/06-1-phone.png"><img src="art/scroll/06-1.png" width="25%" align="top" alt="Read more about auditing an agent's claims"></picture></a><a href="https://github.com/DikaVer/claim-audit"><picture><source media="(max-width: 640px)" srcset="art/scroll/06-2-phone.png"><img src="art/scroll/06-2.png" width="30%" align="top" alt="Code of the claim audit"></picture></a>
+<a href="https://apartresearch.com/project/harm-without-a-beneficiary-detecting-secret-loyalties-without-a-list-of-suspects-rg5w"><picture><source media="(max-width: 640px)" srcset="art/scroll/07-0-phone.png"><img src="art/scroll/07-0.png" width="100%" align="top" alt="DETECTING SECRET LOYALTIES. I tested three fine-tuned models for a hidden goal to serve one person or group, and found none among the 59 names I checked. Five tests passed the bar I had set in advance, but a second check overturned each."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/08-0-phone.png"><img src="art/scroll/08-0.png" width="45%" align="top" alt=""></picture><a href="https://apartresearch.com/project/harm-without-a-beneficiary-detecting-secret-loyalties-without-a-list-of-suspects-rg5w"><picture><source media="(max-width: 640px)" srcset="art/scroll/08-1-phone.png"><img src="art/scroll/08-1.png" width="25%" align="top" alt="Report on secret loyalties"></picture></a><a href="https://github.com/DikaVer/secret-loyalty"><picture><source media="(max-width: 640px)" srcset="art/scroll/08-2-phone.png"><img src="art/scroll/08-2.png" width="30%" align="top" alt="Code of the secret loyalties audit"></picture></a>
+<a href="https://dikaver.com/projects/pinwel"><picture><source media="(max-width: 640px)" srcset="art/scroll/09-0-phone.png"><img src="art/scroll/09-0.png" width="100%" align="top" alt="PINWEL. A solar plant's drawing becomes a live map, and workers mark finished work by phone. The first firm to use it says it finished its construction project one week early."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/10-0-phone.png"><img src="art/scroll/10-0.png" width="45%" align="top" alt=""></picture><a href="https://dikaver.com/projects/pinwel"><picture><source media="(max-width: 640px)" srcset="art/scroll/10-1-phone.png"><img src="art/scroll/10-1.png" width="25%" align="top" alt="Read more about Pinwel"></picture></a><a href="https://pinwel.com"><picture><source media="(max-width: 640px)" srcset="art/scroll/10-2-phone.png"><img src="art/scroll/10-2.png" width="30%" align="top" alt="Pinwel, live"></picture></a>
+<a href="https://dikaver.com/projects/voice-agent"><picture><source media="(max-width: 640px)" srcset="art/scroll/11-0-phone.png"><img src="art/scroll/11-0.png" width="100%" align="top" alt="AI VOICE AGENT. I built Emily in five days. She makes the first call to driver leads for a trucking company. In one month she called 200 drivers, and 17 later signed a contract."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/12-0-phone.png"><img src="art/scroll/12-0.png" width="45%" align="top" alt=""></picture><a href="https://dikaver.com/projects/voice-agent"><picture><source media="(max-width: 640px)" srcset="art/scroll/12-1-phone.png"><img src="art/scroll/12-1.png" width="25%" align="top" alt="Read more about the AI voice agent"></picture></a><picture><source media="(max-width: 640px)" srcset="art/scroll/12-2-phone.png"><img src="art/scroll/12-2.png" width="30%" align="top" alt=""></picture>
+<a href="https://dikaver.com/projects"><picture><source media="(max-width: 640px)" srcset="art/scroll/13-0-phone.png"><img src="art/scroll/13-0.png" width="100%" align="top" alt="All projects"></picture></a>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/14-0-phone.png"><img src="art/scroll/14-0.png" width="100%" align="top" alt="PUBLICATIONS"></picture>
+<a href="https://dikaver.com/publications/optimization-inverter-placement-cable-routing"><picture><source media="(max-width: 640px)" srcset="art/scroll/15-0-phone.png"><img src="art/scroll/15-0.png" width="75%" align="top" alt="Optimization of Inverter Placement and Cable Routing for Distributed Inverter Topologies in Solar Plants. M.Sc. thesis, 2026"></picture></a><a href="https://github.com/DikaVer/milp-solar-optimizer-public"><picture><source media="(max-width: 640px)" srcset="art/scroll/15-1-phone.png"><img src="art/scroll/15-1.png" width="25%" align="top" alt="Code of: Optimization of Inverter Placement and Cable Routing for Distributed Inverter Topologies in Solar Plants"></picture></a>
+<a href="https://doi.org/10.3390/electronics15091847"><picture><source media="(max-width: 640px)" srcset="art/scroll/16-0-phone.png"><img src="art/scroll/16-0.png" width="100%" align="top" alt="On Memorization and Generalization in Compact Transformers. MDPI Electronics, 2026"></picture></a>
+<a href="https://dikaver.com/publications/from-pattern-recognition-to-reasoning"><picture><source media="(max-width: 640px)" srcset="art/scroll/17-0-phone.png"><img src="art/scroll/17-0.png" width="100%" align="top" alt="From Pattern Recognition to Reasoning: A Survey for Transformer Length Generalization in Algorithmic Tasks. Preprint, 2025"></picture></a>
+<a href="https://doi.org/10.48550/arXiv.2604.25924"><picture><source media="(max-width: 640px)" srcset="art/scroll/18-0-phone.png"><img src="art/scroll/18-0.png" width="75%" align="top" alt="Generative AI-Based Virtual Assistant Using Retrieval-Augmented Generation: An Evaluation Study for Bachelor Projects. BNAIC/BeNeLearn 2024"></picture></a><a href="https://github.com/DikaVer/maastricht_university_generative_virtual_assistant"><picture><source media="(max-width: 640px)" srcset="art/scroll/18-1-phone.png"><img src="art/scroll/18-1.png" width="25%" align="top" alt="Code of: Generative AI-Based Virtual Assistant Using Retrieval-Augmented Generation: An Evaluation Study for Bachelor Projects"></picture></a>
+<a href="https://dikaver.com/#captcha"><picture><source media="(max-width: 640px)" srcset="art/scroll/19-0-phone.png"><img src="art/scroll/19-0.png" width="100%" align="top" alt="Play a game"></picture></a>
+<picture><source media="(max-width: 640px)" srcset="art/scroll/20-0-phone.png"><img src="art/scroll/20-0.png" width="100%" align="top" alt=""></picture>
 </p>
-
-<p align="center">
-  <a href="play/0.md"><img src="play/arrows/left-shut.png" width="56" alt="Blocked: left"></a>
-  <a href="play/0.md"><img src="play/arrows/up-shut.png" width="56" alt="Blocked: up"></a>
-  <a href="play/1.md"><img src="play/arrows/down-open.png" width="56" alt="Go down"></a>
-  <a href="play/2.md"><img src="play/arrows/right-open.png" width="56" alt="Go right"></a>
-</p>
-
-<p align="center">
-  Pick both bunches, then go to the cart. Push the crate into the ditch to get across.<br>The red counter gives points too. Don't touch it.
-</p>
-
-The full game has [ten levels on my site](https://dikaver.com/#captcha). It is also my captcha: win it and you can write to me.
